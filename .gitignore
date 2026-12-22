@@ -1,0 +1,18 @@
+# DOS / 8086 assembler build artifacts
+*.OBJ
+*.obj
+*.EXE
+*.exe
+*.COM
+*.com
+*.MAP
+*.map
+*.LST
+*.lst
+*.CRF
+*.crf
+*.BAK
+*.bak
+*.SWP
+*.swp
+*~
