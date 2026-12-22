@@ -1,7 +1,7 @@
 # 8086 Assembly Mini Bank System
 
-[![GitHub issues](https://img.shields.io/github/issues/red1gr/mini-bank-asm8086?style=for-the-badge)](https://github.com/red1gr/mini-bank-asm8086/issues)
-[![GitHub license](https://img.shields.io/github/license/red1gr/mini-bank-asm8086?style=for-the-badge)](LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/red1gr/MiniBank-Asm8086?style=for-the-badge)](https://github.com/red1gr/mini-bank-asm8086/issues)
+[![GitHub license](https://img.shields.io/github/license/red1gr/MiniBank-Asm8086?style=for-the-badge)](LICENSE)
 
 A pure 16-bit **8086 Assembly** banking console application for DOS. It demonstrates real-mode memory segmentation, DOS interrupts (`INT 21h`), buffered numeric input parsing, unsigned 16-bit arithmetic with overflow/overdraft checks, and modular procedures.
 
