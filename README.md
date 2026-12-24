@@ -1,6 +1,6 @@
 # 8086 Assembly Mini Bank System
 
-[![GitHub issues](https://img.shields.io/github/issues/red1gr/MiniBank-Asm8086?style=for-the-badge)](https://github.com/red1gr/mini-bank-asm8086/issues)
+[![GitHub issues](https://img.shields.io/github/issues/red1gr/MiniBank-Asm8086?style=for-the-badge)](https://github.com/red1gr/MiniBank-Asm8086/issues)
 [![GitHub license](https://img.shields.io/github/license/red1gr/MiniBank-Asm8086?style=for-the-badge)](LICENSE)
 
 A pure 16-bit **8086 Assembly** banking console application for DOS. It demonstrates real-mode memory segmentation, DOS interrupts (`INT 21h`), buffered numeric input parsing, unsigned 16-bit arithmetic with overflow/overdraft checks, and modular procedures.
@@ -32,14 +32,14 @@ A pure 16-bit **8086 Assembly** banking console application for DOS. It demonstr
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/red1gr/mini-bank-asm8086.git
-   cd mini-bank-asm8086
+   git clone https://github.com/red1gr/MiniBank-Asm8086.git
+   cd MiniBank-Asm8086
    ```
 
 2. **Mount the folder in DOSBox:**
    ```dos
-   REM Replace C:\path\to\mini-bank-asm8086 with your actual path
-   mount c C:\path\to\mini-bank-asm8086
+   REM Replace C:\path\to\MiniBank-Asm8086 with your actual path
+   mount c C:\path\to\MiniBank-Asm8086
    c:
    ```
 
@@ -83,7 +83,7 @@ Type the option number, then press Enter.
 ## Project Structure
 
 ```text
-mini-bank-asm8086/
+MiniBank-Asm8086/
 ├── .gitignore    # Ignores DOS build artifacts (*.obj, *.exe, *.map, etc.)
 ├── LICENSE       # Apache License 2.0
 ├── README.md     # Project documentation
@@ -130,5 +130,5 @@ Licensed under the [Apache License 2.0](LICENSE).
 
 ## Support & Contact
 
-- **Issues:** [GitHub Issues](https://github.com/red1gr/mini-bank-asm8086/issues)
+- **Issues:** [GitHub Issues](https://github.com/red1gr/MiniBank-Asm8086/issues)
 - **Contact:** [mail@red1gr.dev](mailto:mail@red1gr.dev)
